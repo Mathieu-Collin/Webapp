@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev --turbopack",
+    "dev": "next dev --turbopack --port 4000",
     "build": "next build",
     "start": "node server.js",
     "lint": "next lint"
@@ -45,6 +45,15 @@
   },
   "overrides": {
     "react-is": "19.1.0"
+  },
+  "pnpm": {
+    "overrides": {
+      "yallist": "^4.0.0",
+      "lru-cache": "^6.0.0",
+      "react": "19.1.0",
+      "react-dom": "19.1.0",
+      "scheduler": "^0.26.0"
+    }
   },
   "packageManager": "pnpm@10.10.0+sha512.d615db246fe70f25dcfea6d8d73dee782ce23e2245e3c4f6f888249fb568149318637dca73c2c5c8ef2a4ca0d5657fb9567188bfab47f566d1ee6ce987815c39"
 }
